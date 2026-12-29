@@ -3,9 +3,9 @@
  * The build replaces the three placeholders. Not a promise of offline use: a dish never
  * opened, and augmented reality, still need the network.
  */
-const SHELL_CACHE = "sd3d-shell-4ea550ccdbfe";
+const SHELL_CACHE = "sd3d-shell-cd8fad8bf4fd";
 const MODEL_CACHE = "sd3d-models-bcc945cc5e5a";
-const SHELL_FILES = ",burger/,salade/,cocktail/,qr/,assets/index-vtrXrWXs.js,assets/model-viewer-xOLB7dr0.js,assets/index-Bk00eYOP.css,assets/signature-burger-CZhiwcS_.webp,assets/signature-cocktail-CUmJLWmr.webp,assets/signature-salade-BxWp-u3Q.webp".split(",");
+const SHELL_FILES = ",burger/,salade/,cocktail/,qr/,assets/index-96Mkl9XD.js,assets/model-viewer-B7O6K9Mi.js,assets/burger-avant-1200-D0Q6V8-Y.webp,assets/burger-avant-720-CKnuGX7P.webp,assets/cocktail-avant-1200-BwAHcPPg.webp,assets/cocktail-avant-720-CWn8YBOT.webp,assets/index-Dg0LYklj.css,assets/salade-avant-1200-C8RzJG90.webp,assets/salade-avant-720-CTObUA1s.webp,assets/signature-burger-CZhiwcS_.webp,assets/signature-cocktail-CUmJLWmr.webp,assets/signature-salade-BxWp-u3Q.webp".split(",");
 const ROOT = new URL("./", self.location.href).href;
 
 self.addEventListener("install", (event) => {
